@@ -1,0 +1,12 @@
+name: Wrong or unexpected result
+description: A check returned something that looks wrong
+labels: [bug]
+body:
+  - type: input
+    attributes: { label: Request, description: "Endpoint and query, e.g. /v1/hl/pretrade-check?coin=xyz:NVDA&side=long&size_usd=1000&leverage=5" }
+    validations: { required: true }
+  - type: input
+    attributes: { label: as_of, description: "The as_of value from the response" }
+  - type: textarea
+    attributes: { label: What you expected and what you got }
+    validations: { required: true }

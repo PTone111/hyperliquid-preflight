@@ -1,5 +1,11 @@
 # hyperliquid-preflight
 
+![hyperliquid-preflight](docs/banner.png)
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![MCP](https://img.shields.io/badge/MCP-streamable%20HTTP-6e56cf)](examples/mcp-config.md)
+[![x402](https://img.shields.io/badge/x402-Base%20USDC%20%7C%20BNB%20USDT-0052ff)](https://x402.org)
+
 Check a Hyperliquid perp trade before you place it. Built for AI agents, and it works from a plain script too.
 
 HIP-3 stock perps (xyz:NVDA, xyz:TSLA, ...) keep trading when the US stock market is closed.
@@ -19,6 +25,16 @@ The check returns `risk_level` low, medium or high with reasons, covering:
 - fees
 
 It is read-only: it never places orders and never needs keys.
+
+## Quick start
+
+```bash
+# free: which listing of NVDA should I trade?
+curl -A my-agent https://x402-bsc-tools.x402-bsc-tools.workers.dev/v1/hl/market-verify?symbol=NVDA
+
+# Claude Code: add the MCP server
+claude mcp add --transport http preflight https://x402-bsc-tools.x402-bsc-tools.workers.dev/mcp
+```
 
 ## Use it
 

@@ -1,0 +1,7 @@
+name: Feature request
+description: A check, market or integration you would like
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes: { label: What would help, description: "Which check or integration, and how your agent would use it" }
+    validations: { required: true }
