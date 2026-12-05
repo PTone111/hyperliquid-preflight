@@ -1,0 +1,2692 @@
+{
+ "verified_at": "2026-12-05T09:36:25Z",
+ "holiday_year": 2026,
+ "sources": [
+  "https://docs.trade.xyz/perpetuals/specifications-and-schedules/specification-index",
+  "https://docs.trade.xyz/perpetuals/specifications-and-schedules/holiday-closures",
+  "https://docs.trade.xyz/perpetuals/mechanics/discovery-bounds"
+ ],
+ "notes": "Times are ET. Holiday page lists dates without a year; year inferred from MLK Day. Base-metal/energy calendars exist on the page but every commodity row says it follows futures holiday closures.",
+ "markets": {
+  "xyz:SP500": {
+   "max_leverage": 50.0,
+   "discovery_bound_pct": 2.0,
+   "resets": 1,
+   "margin_mode": "Cross Margin",
+   "external_hours": "From Sunday 6:00 PM ET to Friday 5:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:XYZ100": {
+   "max_leverage": 30.0,
+   "discovery_bound_pct": 3.5,
+   "resets": 1,
+   "margin_mode": "Cross Margin",
+   "external_hours": "From Sunday 6:00 PM ET to Friday 5:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:BRENTOIL": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 2,
+   "margin_mode": "Cross Margin",
+   "external_hours": "From Sunday 6PM ET to Friday 6PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1080
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:CL": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 2,
+   "margin_mode": "Cross Margin",
+   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:NATGAS": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:GOLD": {
+   "max_leverage": 25.0,
+   "discovery_bound_pct": 4.0,
+   "resets": 2,
+   "margin_mode": "Cross Margin",
+   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:SILVER": {
+   "max_leverage": 25.0,
+   "discovery_bound_pct": 4.0,
+   "resets": 2,
+   "margin_mode": "Cross Margin",
+   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:PLATINUM": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:PALLADIUM": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:COPPER": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:JPY": {
+   "max_leverage": 50.0,
+   "discovery_bound_pct": 2.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "From Sunday 5PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1020
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "holidays": "none",
+    "overnight": false
+   }
+  },
+  "xyz:EUR": {
+   "max_leverage": 50.0,
+   "discovery_bound_pct": 2.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "From Sunday 5PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1020
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "holidays": "none",
+    "overnight": false
+   }
+  },
+  "xyz:GBP": {
+   "max_leverage": 50.0,
+   "discovery_bound_pct": 2.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "From Sunday 5PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1020
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "holidays": "none",
+    "overnight": false
+   }
+  },
+  "xyz:URNM": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:TSLA": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 2,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:NVDA": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:GOOGL": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 2,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:INTC": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:MU": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:PLTR": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:ORCL": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:MSTR": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 2,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:MSFT": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 2,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:META": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 2,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:AMZN": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 2,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:AMD": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:AAPL": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:COIN": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:HOOD": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:NFLX": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:CRCL": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:SNDK": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:RIVN": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:USAR": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:TSM": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:SKHX": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Cross Margin",
+   "external_hours": "Refer to Korea External Session",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Refer to Korea External Session"
+   }
+  },
+  "xyz:SMSN": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Refer to Korea External Session",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Refer to Korea External Session"
+   }
+  },
+  "xyz:HYUNDAI": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Refer to Korea External Session",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Refer to Korea External Session"
+   }
+  },
+  "xyz:EWY": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:EWJ": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:EWT": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:BABA": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:CRWV": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:DKNG": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:HIMS": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:COST": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:LLY": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:JP225": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Refer to #external-coverage",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Refer to #external-coverage"
+   }
+  },
+  "xyz:KR200": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Refer to #external-coverage",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Refer to #external-coverage"
+   }
+  },
+  "xyz:BIRD": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:DRAM": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:XLE": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:BX": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:LITE": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:GME": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:RKLB": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:MRVL": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:ZM": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:EWZ": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:EBAY": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:PURRDAT": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 2,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:ARM": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:BB": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:ASML": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:IBM": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:DELL": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:AVGO": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:NOW": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:WDC": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:NBIS": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:BE": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:SMH": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:NOK": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:MINIMAX": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Mon - Fri: 9:30 AM – 12:00 PM HKT; 1:00 PM – 4:00 PM HKT",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Mon - Fri: 9:30 AM – 12:00 PM HKT; 1:00 PM – 4:00 PM HKT"
+   }
+  },
+  "xyz:ZHIPU": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Mon - Fri: 9:30 AM – 12:00 PM HKT; 1:00 PM – 4:00 PM HKT",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Mon - Fri: 9:30 AM – 12:00 PM HKT; 1:00 PM – 4:00 PM HKT"
+   }
+  },
+  "xyz:QCOM": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:STRC": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:KIOXIA": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 2,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Morning Session: 8:20 AM – 4:30 PM JST Afternoon Session: 5:00 PM – 11:59 PM JST",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Morning Session: 8:20 AM – 4:30 PM JST Afternoon Session: 5:00 PM – 11:59 PM JST"
+   }
+  },
+  "xyz:SOFTBANK": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 2,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Morning Session: 8:20 AM – 4:30 PM JST Afternoon Session: 5:00 PM – 11:59 PM JST",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Morning Session: 8:20 AM – 4:30 PM JST Afternoon Session: 5:00 PM – 11:59 PM JST"
+   }
+  },
+  "xyz:BOT": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:AMAT": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:SHAZ": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:GIGADEV": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday through Friday: 9:30–11:30 a.m. and 1:00–2:57 p.m.",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Monday through Friday: 9:30–11:30 a.m. and 1:00–2:57 p.m."
+   }
+  },
+  "xyz:KORU": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:GEV": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:LYTE": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:NCLD": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:SOXL": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:IREN": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:AAOI": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:RDDT": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:NET": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:CRWD": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:MAGS": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:MRNA": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:XBI": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:BMNR": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:KSTR": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:SNXX": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:CVX": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:TLT": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:HO": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 2,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1080
+    ],
+    "end": [
+     5,
+     1020
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1020,
+     "to": 1080
+    },
+    "holidays": "futures",
+    "overnight": false
+   }
+  },
+  "xyz:UMC": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:LRCX": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:GLW": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:TWST": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:CAMBRICON": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday through Friday (UTC +8): 9:30–11:30 a.m. and 1:00–2:57 p.m.",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Monday through Friday (UTC +8): 9:30–11:30 a.m. and 1:00–2:57 p.m."
+   }
+  },
+  "xyz:RELIANCE": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Refer to India FO External Session",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Refer to India FO External Session"
+   }
+  },
+  "xyz:NIFTY": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Refer to India FO External Session",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 0.5,
+   "schedule": {
+    "kind": "unknown",
+    "text": "Refer to India FO External Session"
+   }
+  },
+  "xyz:ICE": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 2,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     570
+    ],
+    "end": [
+     5,
+     960
+    ],
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:MUU": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:TTWO": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:PANW": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:ANT": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 20.0,
+   "resets": 3,
+   "margin_mode": "Cross Margin",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:SOXS": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:TQQQ": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "holidays": "equities",
+    "overnight": true
+   }
+  }
+ },
+ "holidays": {
+  "futures": {
+   "2026-01-01": [],
+   "2026-01-19": [
+    [
+     0,
+     780
+    ],
+    [
+     1080,
+     1440
+    ]
+   ],
+   "2026-02-16": [
+    [
+     0,
+     780
+    ],
+    [
+     1080,
+     1440
+    ]
+   ],
+   "2026-04-03": [
+    [
+     0,
+     555
+    ]
+   ],
+   "2026-05-25": [
+    [
+     0,
+     780
+    ],
+    [
+     1080,
+     1440
+    ]
+   ],
+   "2026-06-19": [
+    [
+     0,
+     780
+    ]
+   ],
+   "2026-07-03": [
+    [
+     0,
+     780
+    ]
+   ],
+   "2026-09-07": [
+    [
+     0,
+     780
+    ],
+    [
+     1080,
+     1440
+    ]
+   ],
+   "2026-11-26": [
+    [
+     0,
+     780
+    ],
+    [
+     1080,
+     1440
+    ]
+   ],
+   "2026-11-27": [
+    [
+     0,
+     795
+    ]
+   ],
+   "2026-12-24": [
+    [
+     0,
+     795
+    ]
+   ],
+   "2026-12-25": [],
+   "2026-12-31": [
+    [
+     0,
+     1020
+    ]
+   ]
+  },
+  "equities": {
+   "2026-01-01": [],
+   "2026-01-19": [],
+   "2026-02-16": [],
+   "2026-04-03": [],
+   "2026-05-25": [],
+   "2026-06-19": [],
+   "2026-07-03": [],
+   "2026-09-07": [],
+   "2026-11-26": [],
+   "2026-11-27": [
+    [
+     240,
+     570
+    ],
+    [
+     570,
+     780
+    ]
+   ],
+   "2026-12-24": [
+    [
+     240,
+     570
+    ],
+    [
+     570,
+     780
+    ]
+   ],
+   "2026-12-25": []
+  },
+  "overnight_closed": [
+   "2026-01-18",
+   "2026-02-15",
+   "2026-04-02",
+   "2026-05-24",
+   "2026-06-18",
+   "2026-07-03",
+   "2026-09-06",
+   "2026-11-25",
+   "2026-12-24"
+  ]
+ }
+}
