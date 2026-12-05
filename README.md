@@ -39,12 +39,13 @@ claude mcp add --transport http preflight https://x402-bsc-tools.x402-bsc-tools.
 
 ## Use it
 
-| How | Where |
-|---|---|
-| Agent Skill | copy `skill/hyperliquid-preflight/` into your agent's skills folder |
-| MCP server (streamable HTTP) | `https://x402-bsc-tools.x402-bsc-tools.workers.dev/mcp`, see [examples/mcp-config.md](examples/mcp-config.md) |
-| HTTP | `GET /v1/hl/pretrade-check?coin=xyz:NVDA&side=long&size_usd=1000&leverage=5&hold_hours=24` |
-| Python gate around your own order code | [examples/check_then_trade.py](examples/check_then_trade.py), standard library only |
+- **Agent Skill:** copy [`skill/hyperliquid-preflight/`](skill/hyperliquid-preflight/SKILL.md) into your agent's skills folder.
+- **MCP server** (streamable HTTP): `https://x402-bsc-tools.x402-bsc-tools.workers.dev/mcp`. See [examples/mcp-config.md](examples/mcp-config.md).
+- **HTTP:**
+  ```
+  GET /v1/hl/pretrade-check?coin=xyz:NVDA&side=long&size_usd=1000&leverage=5&hold_hours=24
+  ```
+- **Python:** [examples/check_then_trade.py](examples/check_then_trade.py) gates your own order code behind the check, using the standard library only.
 
 Pricing via [x402](https://x402.org), per call, USDC on Base or USDT on BNB Chain.
 `hl_pretrade_check` costs $0.02, `hl_account_audit` (builder fee approvals, agent wallets, positions near liquidation) $0.01, and `hl_market_verify` is free.
