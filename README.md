@@ -2,6 +2,7 @@
 
 ![hyperliquid-preflight](docs/banner.png)
 
+[![CI](https://github.com/PTone111/hyperliquid-preflight/actions/workflows/ci.yml/badge.svg)](https://github.com/PTone111/hyperliquid-preflight/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![MCP](https://img.shields.io/badge/MCP-streamable%20HTTP-6e56cf)](examples/mcp-config.md)
 [![x402](https://img.shields.io/badge/x402-Base%20USDC%20%7C%20BNB%20USDT-0052ff)](https://x402.org)
