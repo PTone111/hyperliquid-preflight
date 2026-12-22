@@ -1,5 +1,5 @@
 {
- "verified_at": "2026-12-05T09:36:25Z",
+ "verified_at": "2026-12-21T02:58:41Z",
  "holiday_year": 2026,
  "sources": [
   "https://docs.trade.xyz/perpetuals/specifications-and-schedules/specification-index",
@@ -13,7 +13,8 @@
    "discovery_bound_pct": 2.0,
    "resets": 1,
    "margin_mode": "Cross Margin",
-   "external_hours": "From Sunday 6:00 PM ET to Friday 5:00 PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -45,7 +46,8 @@
    "discovery_bound_pct": 3.5,
    "resets": 1,
    "margin_mode": "Cross Margin",
-   "external_hours": "From Sunday 6:00 PM ET to Friday 5:00 PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -77,7 +79,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 2,
    "margin_mode": "Cross Margin",
-   "external_hours": "From Sunday 6PM ET to Friday 6PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -88,7 +91,7 @@
     ],
     "end": [
      5,
-     1080
+     1020
     ],
     "maintenance": {
      "days": [
@@ -109,7 +112,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 2,
    "margin_mode": "Cross Margin",
-   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -141,7 +145,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -173,7 +178,8 @@
    "discovery_bound_pct": 4.0,
    "resets": 2,
    "margin_mode": "Cross Margin",
-   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -205,7 +211,8 @@
    "discovery_bound_pct": 4.0,
    "resets": 2,
    "margin_mode": "Cross Margin",
-   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -237,7 +244,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -269,7 +277,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -301,7 +310,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -333,7 +343,8 @@
    "discovery_bound_pct": 2.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "From Sunday 5PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 5:00 PM to Friday 5:00 PM ET",
+   "internal_hours": "Weekend: Friday 5:00 PM to Sunday 5:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -355,7 +366,8 @@
    "discovery_bound_pct": 2.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "From Sunday 5PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 5:00 PM to Friday 5:00 PM ET",
+   "internal_hours": "Weekend: Friday 5:00 PM to Sunday 5:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -377,7 +389,8 @@
    "discovery_bound_pct": 2.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "From Sunday 5PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 5:00 PM to Friday 5:00 PM ET",
+   "internal_hours": "Weekend: Friday 5:00 PM to Sunday 5:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -399,19 +412,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
@@ -421,7 +445,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 2,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -434,6 +459,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -443,7 +478,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -456,6 +492,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -465,7 +511,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 2,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -478,6 +525,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -487,7 +544,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -500,6 +558,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -509,7 +577,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -522,6 +591,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -531,7 +610,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -544,6 +624,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -553,7 +643,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -566,6 +657,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -575,7 +676,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 2,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -588,6 +690,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -597,7 +709,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 2,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -610,6 +723,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -619,7 +742,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 2,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -632,6 +756,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -641,7 +775,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 2,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -654,6 +789,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -663,7 +808,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -676,6 +822,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -685,7 +841,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -698,6 +855,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -707,7 +874,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -720,6 +888,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -729,7 +907,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -742,6 +921,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -751,7 +940,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -764,6 +954,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -773,7 +973,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -786,6 +987,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -795,7 +1006,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -808,6 +1020,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -817,7 +1039,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -830,6 +1053,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -839,19 +1072,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 9:15 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 9:15 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 9:15 PM (ET) Weekend: Friday 8:00 PM to Sunday 9:15 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      0,
-     1205
+     1275
     ],
     "end": [
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1275
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -861,7 +1105,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -874,6 +1119,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -883,12 +1138,13 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Cross Margin",
-   "external_hours": "Refer to Korea External Session",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "unknown",
-    "text": "Refer to Korea External Session"
+    "text": "See external coverage"
    }
   },
   "xyz:SMSN": {
@@ -896,12 +1152,13 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Refer to Korea External Session",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "unknown",
-    "text": "Refer to Korea External Session"
+    "text": "See external coverage"
    }
   },
   "xyz:HYUNDAI": {
@@ -909,12 +1166,13 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Refer to Korea External Session",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "unknown",
-    "text": "Refer to Korea External Session"
+    "text": "See external coverage"
    }
   },
   "xyz:EWY": {
@@ -922,7 +1180,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -935,6 +1194,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -944,7 +1213,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -957,6 +1227,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -966,7 +1246,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -979,6 +1260,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -988,7 +1279,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1001,6 +1293,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1010,7 +1312,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1023,6 +1326,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1032,19 +1345,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
@@ -1054,7 +1378,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1067,6 +1392,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1076,7 +1411,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1089,6 +1425,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1098,7 +1444,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1111,6 +1458,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1120,12 +1477,13 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Refer to #external-coverage",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
     "kind": "unknown",
-    "text": "Refer to #external-coverage"
+    "text": "See external coverage"
    }
   },
   "xyz:KR200": {
@@ -1133,12 +1491,13 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Refer to #external-coverage",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
     "kind": "unknown",
-    "text": "Refer to #external-coverage"
+    "text": "See external coverage"
    }
   },
   "xyz:BIRD": {
@@ -1146,19 +1505,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
@@ -1168,7 +1538,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1181,6 +1552,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1190,7 +1571,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1203,6 +1585,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1212,19 +1604,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
@@ -1234,7 +1637,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1247,6 +1651,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1256,7 +1670,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1269,6 +1684,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1278,7 +1703,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1291,6 +1717,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1300,7 +1736,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1313,6 +1750,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1322,19 +1769,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
@@ -1344,7 +1802,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1357,6 +1816,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1366,29 +1835,41 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
   },
-  "xyz:PURRDAT": {
+  "xyz:CBRS": {
    "max_leverage": 10.0,
    "discovery_bound_pct": 10.0,
-   "resets": 2,
+   "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1401,6 +1882,49 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:PURRDAT": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 2,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 9:15 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 9:15 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 9:15 PM (ET) Weekend: Friday 8:00 PM to Sunday 9:15 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1275
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1275
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1410,7 +1934,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1423,6 +1948,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1432,19 +1967,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
@@ -1454,7 +2000,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1467,6 +2014,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1476,7 +2033,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1489,6 +2047,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1498,7 +2066,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1511,6 +2080,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1520,7 +2099,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1533,6 +2113,49 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:QNT": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 9:15 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 9:15 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 9:15 PM (ET) Weekend: Friday 8:00 PM to Sunday 9:15 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1275
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1275
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1542,7 +2165,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1555,6 +2179,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1564,7 +2198,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1577,6 +2212,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1586,7 +2231,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1599,6 +2245,49 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:SPCX": {
+   "max_leverage": 20.0,
+   "discovery_bound_pct": 5.0,
+   "resets": 5,
+   "margin_mode": "Cross Margin",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1608,7 +2297,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1621,6 +2311,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1630,7 +2330,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1643,6 +2344,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1652,7 +2363,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1665,6 +2377,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1674,12 +2396,13 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Mon - Fri: 9:30 AM – 12:00 PM HKT; 1:00 PM – 4:00 PM HKT",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "unknown",
-    "text": "Mon - Fri: 9:30 AM – 12:00 PM HKT; 1:00 PM – 4:00 PM HKT"
+    "text": "See external coverage"
    }
   },
   "xyz:ZHIPU": {
@@ -1687,12 +2410,13 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Mon - Fri: 9:30 AM – 12:00 PM HKT; 1:00 PM – 4:00 PM HKT",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "unknown",
-    "text": "Mon - Fri: 9:30 AM – 12:00 PM HKT; 1:00 PM – 4:00 PM HKT"
+    "text": "See external coverage"
    }
   },
   "xyz:QCOM": {
@@ -1700,7 +2424,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1713,6 +2438,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1722,7 +2457,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1735,6 +2471,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1744,12 +2490,13 @@
    "discovery_bound_pct": 10.0,
    "resets": 2,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Morning Session: 8:20 AM – 4:30 PM JST Afternoon Session: 5:00 PM – 11:59 PM JST",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "unknown",
-    "text": "Morning Session: 8:20 AM – 4:30 PM JST Afternoon Session: 5:00 PM – 11:59 PM JST"
+    "text": "See external coverage"
    }
   },
   "xyz:SOFTBANK": {
@@ -1757,12 +2504,13 @@
    "discovery_bound_pct": 10.0,
    "resets": 2,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Morning Session: 8:20 AM – 4:30 PM JST Afternoon Session: 5:00 PM – 11:59 PM JST",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "unknown",
-    "text": "Morning Session: 8:20 AM – 4:30 PM JST Afternoon Session: 5:00 PM – 11:59 PM JST"
+    "text": "See external coverage"
    }
   },
   "xyz:BOT": {
@@ -1770,19 +2518,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
@@ -1792,7 +2551,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1805,6 +2565,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1814,42 +2584,41 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
   },
-  "xyz:GIGADEV": {
+  "xyz:SKHY": {
    "max_leverage": 10.0,
    "discovery_bound_pct": 10.0,
    "resets": 1,
-   "margin_mode": "Normal Isolated",
-   "external_hours": "Monday through Friday: 9:30–11:30 a.m. and 1:00–2:57 p.m.",
-   "funding_multiplier": 0.5,
-   "mark_clamp_pct": 1.0,
-   "schedule": {
-    "kind": "unknown",
-    "text": "Monday through Friday: 9:30–11:30 a.m. and 1:00–2:57 p.m."
-   }
-  },
-  "xyz:KORU": {
-   "max_leverage": 10.0,
-   "discovery_bound_pct": 10.0,
-   "resets": 1,
-   "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "margin_mode": "Cross Margin",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1862,6 +2631,77 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:GIGADEV": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "See external coverage"
+   }
+  },
+  "xyz:CXMT": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 2,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "See external coverage"
+   }
+  },
+  "xyz:KORU": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 9:15 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 9:15 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 9:15 PM (ET) Weekend: Friday 8:00 PM to Sunday 9:15 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1275
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1275
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1871,7 +2711,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1884,6 +2725,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1893,21 +2744,32 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
-     0,
-     1205
+     1,
+     240
     ],
     "end": [
      5,
      1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
-    "overnight": true
+    "overnight": false
    }
   },
   "xyz:NCLD": {
@@ -1915,19 +2777,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
@@ -1937,19 +2810,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 9:15 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 9:15 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 9:15 PM (ET) Weekend: Friday 8:00 PM to Sunday 9:15 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      0,
-     1205
+     1275
     ],
     "end": [
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1275
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1959,7 +2843,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1972,6 +2857,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -1981,7 +2876,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -1994,6 +2890,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2003,7 +2909,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2016,6 +2923,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2025,7 +2942,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2038,6 +2956,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2047,7 +2975,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2060,6 +2989,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2069,7 +3008,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2082,8 +3022,32 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
+   }
+  },
+  "xyz:UNITREE": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 20.0,
+   "resets": 2,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "See external coverage"
    }
   },
   "xyz:MRNA": {
@@ -2091,7 +3055,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2104,6 +3069,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2113,7 +3088,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2126,8 +3102,32 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
+   }
+  },
+  "xyz:SHEIN": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 20.0,
+   "resets": 2,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "See external coverage"
    }
   },
   "xyz:BMNR": {
@@ -2135,7 +3135,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2148,6 +3149,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2157,7 +3168,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2170,6 +3182,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2179,7 +3201,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2192,6 +3215,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2201,7 +3234,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2214,6 +3248,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2223,7 +3267,8 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -2236,6 +3281,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2245,7 +3300,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 2,
    "margin_mode": "Normal Isolated",
-   "external_hours": "From Sunday 6PM ET to Friday 5PM ET",
+   "external_hours": "Hours: Sunday 6:00 PM to Friday 5:00 PM ET Excludes: Monday to Thursday, 5:00 PM to 6:00 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 5:00 PM to 6:00 PM (ET) Weekend: Friday 5:00 PM to Sunday 6:00 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
@@ -2277,7 +3333,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2290,6 +3347,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2299,7 +3366,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2312,6 +3380,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2321,7 +3399,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2334,6 +3413,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2343,21 +3432,32 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
-     0,
-     1205
+     1,
+     240
     ],
     "end": [
      5,
      1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
-    "overnight": true
+    "overnight": false
    }
   },
   "xyz:CAMBRICON": {
@@ -2365,12 +3465,13 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday through Friday (UTC +8): 9:30–11:30 a.m. and 1:00–2:57 p.m.",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "unknown",
-    "text": "Monday through Friday (UTC +8): 9:30–11:30 a.m. and 1:00–2:57 p.m."
+    "text": "See external coverage"
    }
   },
   "xyz:RELIANCE": {
@@ -2378,12 +3479,13 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Refer to India FO External Session",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "unknown",
-    "text": "Refer to India FO External Session"
+    "text": "See external coverage"
    }
   },
   "xyz:NIFTY": {
@@ -2391,12 +3493,27 @@
    "discovery_bound_pct": 5.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Refer to India FO External Session",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 0.5,
    "schedule": {
     "kind": "unknown",
-    "text": "Refer to India FO External Session"
+    "text": "See external coverage"
+   }
+  },
+  "xyz:JIO": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "See external coverage",
+   "internal_hours": "See internal coverage",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "unknown",
+    "text": "See external coverage"
    }
   },
   "xyz:ICE": {
@@ -2404,19 +3521,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 2,
    "margin_mode": "Normal Isolated",
-   "external_hours": "Monday 9:30 AM ET to Friday 4:00 PM ET",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      1,
-     570
+     240
     ],
     "end": [
      5,
-     960
+     1200
     ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
     "holidays": "equities",
     "overnight": false
    }
@@ -2426,7 +3554,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2439,6 +3568,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2448,7 +3587,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2461,28 +3601,16 @@
      5,
      1200
     ],
-    "holidays": "equities",
-    "overnight": true
-   }
-  },
-  "xyz:PANW": {
-   "max_leverage": 10.0,
-   "discovery_bound_pct": 10.0,
-   "resets": 1,
-   "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
-   "funding_multiplier": 0.5,
-   "mark_clamp_pct": 1.0,
-   "schedule": {
-    "kind": "weekly",
-    "start": [
-     0,
-     1205
-    ],
-    "end": [
-     5,
-     1200
-    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2492,7 +3620,8 @@
    "discovery_bound_pct": 20.0,
    "resets": 3,
    "margin_mode": "Cross Margin",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2505,6 +3634,16 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2514,19 +3653,30 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 9:15 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 9:15 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 9:15 PM (ET) Weekend: Friday 8:00 PM to Sunday 9:15 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
     "kind": "weekly",
     "start": [
      0,
-     1205
+     1275
     ],
     "end": [
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1275
+    },
     "holidays": "equities",
     "overnight": true
    }
@@ -2536,7 +3686,8 @@
    "discovery_bound_pct": 10.0,
    "resets": 1,
    "margin_mode": "Normal Isolated",
-   "external_hours": "24/5, from Sunday 8:05 PM ET to Friday 8:00 PM ET",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
    "funding_multiplier": 0.5,
    "mark_clamp_pct": 1.0,
    "schedule": {
@@ -2549,8 +3700,348 @@
      5,
      1200
     ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
     "holidays": "equities",
     "overnight": true
+   }
+  },
+  "xyz:APP": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:COHR": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:WULF": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     240
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
+    "holidays": "equities",
+    "overnight": false
+   }
+  },
+  "xyz:RBLX": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:SMCI": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:SNOW": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:STX": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:PANW": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:ACN": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Hours: Sunday 8:05 PM to Friday 8:00 PM ET Excludes: Monday to Thursday, 8:00 PM to 8:05 PM (ET)",
+   "internal_hours": "Maintenance, Monday to Thursday: 8:00 PM to 8:05 PM (ET) Weekend: Friday 8:00 PM to Sunday 8:05 PM ET",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     0,
+     1205
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "maintenance": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 1205
+    },
+    "holidays": "equities",
+    "overnight": true
+   }
+  },
+  "xyz:KRE": {
+   "max_leverage": 10.0,
+   "discovery_bound_pct": 10.0,
+   "resets": 1,
+   "margin_mode": "Normal Isolated",
+   "external_hours": "Monday to Friday: 4:00 AM to 8:00 PM (ET)",
+   "internal_hours": "Monday to Friday: 12:00 AM to 4:00 AM; 8:00:01 PM to 12:00 AM next day (ET) Saturday to Sunday: 12:00 AM to 12:00 AM next day (ET)",
+   "funding_multiplier": 0.5,
+   "mark_clamp_pct": 1.0,
+   "schedule": {
+    "kind": "weekly",
+    "start": [
+     1,
+     240
+    ],
+    "end": [
+     5,
+     1200
+    ],
+    "daily_internal": {
+     "days": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "from": 1200,
+     "to": 240
+    },
+    "holidays": "equities",
+    "overnight": false
    }
   }
  },
